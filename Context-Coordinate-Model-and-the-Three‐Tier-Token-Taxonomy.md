@@ -35,9 +35,9 @@ Tier 1 (Primitives):     blue.300, blue.500, blue.600
                               ↑
 Tier 2 (Semantic):       color.primary.action = f(coordinate)
                               ↑
-                         **Resolution Algorithm**
+                         Resolution Algorithm
                               ↑
-                         **Context Coordinate: { colorScheme: dark, contrast: high, ... }**
+                         Context Coordinate: { colorScheme: dark, contrast: high, ... }
                               ↑
 Tier 3 (Component):      button.bg.default → {color.primary.action}
 ```
